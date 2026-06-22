@@ -1,0 +1,52 @@
+PROJECT TITLE: Conversational Chatbot with Session Memory
+
+Requirements:
+
+1. Programming Language:
+
+   * Python 3.x
+
+2. Development Environment:
+
+   * Visual Studio Code (VS Code)
+
+3. Libraries/Packages:
+
+   * google-generativeai (Gemini SDK)
+
+4. API Requirement:
+
+   * Valid Gemini API Key obtained from Google AI Studio.
+
+5. Functional Requirements:
+
+   * Accept user input through the terminal.
+   * Connect to a frontier Large Language Model (LLM) using the official SDK.
+   * Maintain conversation history in an in-memory list.
+   * Store every user message in the conversation history.
+   * Store every model response in the conversation history.
+   * Send the complete conversation history with each API request.
+   * Generate context-aware responses based on previous messages.
+   * Continue the conversation until the user exits the application.
+
+6. Non-Functional Requirements:
+
+   * Simple and user-friendly interface.
+   * Fast response generation.
+   * Efficient memory management during a live session.
+   * Secure handling of API keys.
+
+7. Hardware Requirements:
+
+   * Computer/Laptop with internet connection.
+   * Minimum 4 GB RAM.
+
+8. Software Requirements:
+
+   * Windows 10/11, macOS, or Linux.
+   * Python 3.x installed.
+   * Visual Studio Code.
+   * Internet connection for API communication.
+
+Expected Outcome:
+The chatbot should remember previous user messages during the active session and provide context-aware responses by using the stored conversation history.
